@@ -17,9 +17,7 @@ A fun browser game where players catch insects before they multiply.
 
 ## Installation
 
-git clone https://github.com/yourusername/insect-catch-game.git
-
-Open index.html in your browser.
+Open index.html in browser.
 
 ## Future Improvements
 - Levels
